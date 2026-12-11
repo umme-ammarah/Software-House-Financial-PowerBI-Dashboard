@@ -1,0 +1,181 @@
+Month,Department,Expense Category,Actual Amount ($)
+January,IT,Salaries,26189
+January,IT,Software Licenses,50384
+January,IT,Hardware Purchase,32378
+January,IT,Cloud Services,15804
+January,Marketing,Ad Campaigns,41501
+January,Marketing,Social Media,33416
+January,Marketing,Influencer Marketing,26933
+January,Marketing,SEO,12264
+January,Business Development,Client Meetings,19124
+January,Business Development,Networking Events,22505
+January,Business Development,CRM Software,49341
+January,Admin,Office Rent,4015
+January,Admin,Utilities,8583
+January,Admin,Office Supplies,19400
+January,Admin,Maintenance,37593
+February,IT,Salaries,42026
+February,IT,Software Licenses,38784
+February,IT,Hardware Purchase,26709
+February,IT,Cloud Services,20138
+February,Marketing,Ad Campaigns,49350
+February,Marketing,Social Media,4876
+February,Marketing,Influencer Marketing,7502
+February,Marketing,SEO,19818
+February,Business Development,Client Meetings,30947
+February,Business Development,Networking Events,55617
+February,Business Development,CRM Software,51132
+February,Admin,Office Rent,33685
+February,Admin,Utilities,27872
+February,Admin,Office Supplies,49326
+February,Admin,Maintenance,14250
+March,IT,Salaries,21973
+March,IT,Software Licenses,33015
+March,IT,Hardware Purchase,7735
+March,IT,Cloud Services,44104
+March,Marketing,Ad Campaigns,47976
+March,Marketing,Social Media,13226
+March,Marketing,Influencer Marketing,51533
+March,Marketing,SEO,56808
+March,Business Development,Client Meetings,48395
+March,Business Development,Networking Events,7307
+March,Business Development,CRM Software,50135
+March,Admin,Office Rent,41881
+March,Admin,Utilities,15163
+March,Admin,Office Supplies,51336
+March,Admin,Maintenance,7579
+April,IT,Salaries,29349
+April,IT,Software Licenses,25632
+April,IT,Hardware Purchase,41978
+April,IT,Cloud Services,28756
+April,Marketing,Ad Campaigns,33281
+April,Marketing,Social Media,37670
+April,Marketing,Influencer Marketing,44482
+April,Marketing,SEO,53590
+April,Business Development,Client Meetings,36104
+April,Business Development,Networking Events,18330
+April,Business Development,CRM Software,25216
+April,Admin,Office Rent,30190
+April,Admin,Utilities,52335
+April,Admin,Office Supplies,23098
+April,Admin,Maintenance,30435
+May,IT,Salaries,58269
+May,IT,Software Licenses,28100
+May,IT,Hardware Purchase,39240
+May,IT,Cloud Services,38053
+May,Marketing,Ad Campaigns,44184
+May,Marketing,Social Media,34537
+May,Marketing,Influencer Marketing,18139
+May,Marketing,SEO,54390
+May,Business Development,Client Meetings,35901
+May,Business Development,Networking Events,7245
+May,Business Development,CRM Software,34678
+May,Admin,Office Rent,5313
+May,Admin,Utilities,45370
+May,Admin,Office Supplies,4066
+May,Admin,Maintenance,17142
+June,IT,Salaries,50557
+June,IT,Software Licenses,32043
+June,IT,Hardware Purchase,29862
+June,IT,Cloud Services,33485
+June,Marketing,Ad Campaigns,39610
+June,Marketing,Social Media,8787
+June,Marketing,Influencer Marketing,26632
+June,Marketing,SEO,35915
+June,Business Development,Client Meetings,52936
+June,Business Development,Networking Events,11460
+June,Business Development,CRM Software,45872
+June,Admin,Office Rent,55893
+June,Admin,Utilities,28583
+June,Admin,Office Supplies,29552
+June,Admin,Maintenance,29114
+July,IT,Salaries,3207
+July,IT,Software Licenses,16195
+July,IT,Hardware Purchase,34184
+July,IT,Cloud Services,58683
+July,Marketing,Ad Campaigns,39139
+July,Marketing,Social Media,23876
+July,Marketing,Influencer Marketing,3138
+July,Marketing,SEO,57493
+July,Business Development,Client Meetings,52560
+July,Business Development,Networking Events,40648
+July,Business Development,CRM Software,42246
+July,Admin,Office Rent,33302
+July,Admin,Utilities,36316
+July,Admin,Office Supplies,59834
+July,Admin,Maintenance,27017
+August,IT,Salaries,3042
+August,IT,Software Licenses,31519
+August,IT,Hardware Purchase,35302
+August,IT,Cloud Services,28970
+August,Marketing,Ad Campaigns,20663
+August,Marketing,Social Media,57352
+August,Marketing,Influencer Marketing,32967
+August,Marketing,SEO,32872
+August,Business Development,Client Meetings,7125
+August,Business Development,Networking Events,37993
+August,Business Development,CRM Software,59543
+August,Admin,Office Rent,20600
+August,Admin,Utilities,8744
+August,Admin,Office Supplies,47961
+August,Admin,Maintenance,44760
+September,IT,Salaries,50894
+September,IT,Software Licenses,51423
+September,IT,Hardware Purchase,22644
+September,IT,Cloud Services,4618
+September,Marketing,Ad Campaigns,8266
+September,Marketing,Social Media,8315
+September,Marketing,Influencer Marketing,12063
+September,Marketing,SEO,41875
+September,Business Development,Client Meetings,34739
+September,Business Development,Networking Events,49706
+September,Business Development,CRM Software,49061
+September,Admin,Office Rent,11333
+September,Admin,Utilities,29544
+September,Admin,Office Supplies,20802
+September,Admin,Maintenance,37058
+October,IT,Salaries,21375
+October,IT,Software Licenses,48169
+October,IT,Hardware Purchase,13428
+October,IT,Cloud Services,21195
+October,Marketing,Ad Campaigns,6406
+October,Marketing,Social Media,12941
+October,Marketing,Influencer Marketing,26438
+October,Marketing,SEO,48618
+October,Business Development,Client Meetings,45806
+October,Business Development,Networking Events,49822
+October,Business Development,CRM Software,43614
+October,Admin,Office Rent,40913
+October,Admin,Utilities,38461
+October,Admin,Office Supplies,57175
+October,Admin,Maintenance,32766
+November,IT,Salaries,24376
+November,IT,Software Licenses,19212
+November,IT,Hardware Purchase,15883
+November,IT,Cloud Services,39625
+November,Marketing,Ad Campaigns,22153
+November,Marketing,Social Media,37304
+November,Marketing,Influencer Marketing,31105
+November,Marketing,SEO,40539
+November,Business Development,Client Meetings,13356
+November,Business Development,Networking Events,25751
+November,Business Development,CRM Software,48358
+November,Admin,Office Rent,10431
+November,Admin,Utilities,44162
+November,Admin,Office Supplies,30602
+November,Admin,Maintenance,21992
+December,IT,Salaries,40303
+December,IT,Software Licenses,38496
+December,IT,Hardware Purchase,22678
+December,IT,Cloud Services,56420
+December,Marketing,Ad Campaigns,34860
+December,Marketing,Social Media,31015
+December,Marketing,Influencer Marketing,4629
+December,Marketing,SEO,15168
+December,Business Development,Client Meetings,20500
+December,Business Development,Networking Events,7608
+December,Business Development,CRM Software,31110
+December,Admin,Office Rent,24862
+December,Admin,Utilities,42764
+December,Admin,Office Supplies,52800
+December,Admin,Maintenance,37020
